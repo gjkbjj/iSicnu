@@ -17,6 +17,13 @@
 
 新版在本机根据 Android 提供的应用范围标识生成设备码。原始标识不会上传。机器人保存 QQ 与设备码的绑定，公开名单仅包含新版授权摘要。
 
+## 开源来源与许可
+
+- **趣智校园**的设备控制和使用码规则参考并改编自 [LinYu](https://github.com/yehu-imei/linyu)（LinYu Contributors，MIT）。
+- **U净洗衣**的登录、订单查询、下单和支付功能改编自 [SchedR](https://github.com/Alansmaolt/SchedR)（Youwu contributors、RachelDing contributors，MIT）。
+
+[查看上游版本、具体文件、改编范围和完整许可](docs/service-credits.md)。
+
 ## 教务密码与课表安全
 
 - **密码的去向**：教务密码只通过学校的 HTTPS 统一认证服务用于登录。iSicnu 不把教务密码发给项目服务器或 GitHub。
