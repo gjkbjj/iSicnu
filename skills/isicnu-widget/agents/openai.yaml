@@ -1,0 +1,4 @@
+interface:
+  display_name: "iSicnu 课表主题"
+  short_description: "按描述或图片生成三种尺寸的动态课表主题，打包并检查可导入的搭配文件"
+  default_prompt: "请用 $isicnu-widget 制作一套清新森林风的动态课表主题，提供三种尺寸的 .iswidget 文件。"

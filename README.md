@@ -2,6 +2,18 @@
 
 一站式四川师范大学服务平台，包名 `com.gakiji.isicnu`，支持 Android 12 及以上系统。
 
+## 用 AI 做专属课表小组件
+
+把本仓库链接和想要的风格发给能联网、运行 Python 并生成文件的 AI。可以直接复制这句话，换掉里面的设计要求。
+
+> 请打开 https://github.com/gjkbjj/iSicnu ，按 README 里的小组件开发 Skill 做一套薄荷绿手绘风课表。上课前 5 分钟提醒我出门，没课时显示“今天归我”。把 2×2、4×2、4×4 打包在一起，检查后直接给我可导入的 .iswidget 文件。
+
+**给 AI 的入口**　请读取 [SKILL.md](https://github.com/gjkbjj/iSicnu/blob/v2/skills/isicnu-widget/SKILL.md)（[纯文本](https://raw.githubusercontent.com/gjkbjj/iSicnu/v2/skills/isicnu-widget/SKILL.md)），按[格式规范](https://github.com/gjkbjj/iSicnu/blob/v2/skills/isicnu-widget/references/format.md)和[打包工具](https://raw.githubusercontent.com/gjkbjj/iSicnu/v2/skills/isicnu-widget/scripts/widget.py)生成主题。工具只需 Python 3.9 及以上版本。
+
+- **AI 无法打开链接时**，可[下载完整开发规范 .skill](https://raw.githubusercontent.com/gjkbjj/iSicnu/v2/skills/isicnu-widget.skill) 发给它。若不支持该后缀，改为 `.zip` 解压后上传其中的文件。
+- **手机导入**　使用支持 `.iswidget 2.0` 的新版 iSicnu，在「个性化课表 → 搭配 → 导入搭配」选择 AI 生成的 `.iswidget`，点「保存并使用」，预览后点「设置」或「应用」。旧版 1.6.0 不支持。
+- **保护隐私**　AI 只需要设计要求和你想使用的素材。课程、时间和地点由手机自动填入，无需上传课表、账号或设备码。
+
 ## 新版与旧版
 
 这里是 iSicnu 的 [v2 更新分支](https://github.com/gjkbjj/iSicnu/tree/v2)。新版尚未正式发布。后续下载链接和更新说明在本页公布。
